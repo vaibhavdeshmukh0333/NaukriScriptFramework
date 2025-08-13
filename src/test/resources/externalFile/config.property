@@ -1,0 +1,27 @@
+browser=chrome
+user_id=1
+excelPath=D:\Vaibhav Study\Software Testing\Testing Software Files\eclipse-jee-oxygen-R-win32-x86_64\eclipse\NaukriScript\src\test\resources\externalFile\inputdata.xlsx
+homePageTitle=Home | Mynaukri
+homePageURl=https://www.naukri.com/mnjuser/homepage
+recommendedPageURL=https://www.naukri.com/mnjuser/recommendedjobs
+profileURL=https://www.naukri.com/mnjuser/profile
+profileStatus=Today
+jobTitleXpathRecommendedJObPage=//div[contains(@class,'jobTupleHeader')]/div/p
+jobSkillsXpathRecommendedJObPage=.//ul[contains(@class, 'tags')]/li
+newJObPageURl=https://www.naukri.com/senior-automation-engineer-jobs-in-pune?expJD=true
+totalExperience=7
+relevantExperience=3
+notice=immediate joiner
+relocate=yes
+Current Location=pune
+experience=3
+Preferred Location =pune
+Highest Qualification=BSc computer science
+Highest Qualification Grade Percentage=
+How many years of experience do you have in Java=3
+How many years of experience do you have in Selenium=3
+How many years of experience do you have in Automation Testing=3
+How many years of experience do you have in SDET=3
+xpath=//div[contains(@class,'_chatBotContainer')]/div/div/div[contains(@class,'chatbot_MessageContainer')]/div/div
+expectedSearchJobURL=https://www.naukri.com/job-listings
+How many years of experience do you have in Selenium With Java?=3
